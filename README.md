@@ -1,2 +1,3 @@
-# AI_Mood_Journal
-An intelligent mood tracking journal that uses AI for sentiment analysis and emotional pattern recognition.
+# AI Mood Journal
+
+AI Mood Journal is a Streamlit web app that analyzes journal entries using sentiment analysis and provides supportive responses while tracking mood trends.
